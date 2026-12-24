@@ -104,7 +104,12 @@ Website for a family-owned candy-toy maker. A playful brand site on top of a str
 Website for a Dubai studio that wraps, protects and restyles high-end cars. The work is shown first, with service and vehicle pages built for local search and quotes one WhatsApp message away.
 <br><sub>Next.js · SEO</sub>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+  <a href="https://one-inbox-itehad.vercel.app/send"><img src="assets/one-inbox.jpg" alt="One Inbox"></a>
+  <h3><a href="https://one-inbox-itehad.vercel.app/send">One Inbox</a></h3>
+  Turns a housing society's messages, in English or Roman Urdu, into draft records for the right department. An AI agent looks up plots, owners and dues and asks when details are missing. Nothing becomes a record until staff approve it.
+  <br><sub>Next.js · NestJS · PostgreSQL · Prisma · Groq · MCP</sub>
+</td>
 </tr>
 </table>
 
